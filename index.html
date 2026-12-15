@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WeatherX ایران</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">Weather<span>X</span></div>
+      <div class="tag">هواشناسی شهرهای ایران</div>
+    </header>
+    <section class="search">
+      <input id="city" value="تهران" placeholder="نام شهر ایران، مثل شیراز">
+      <button id="searchBtn">جست‌وجو</button>
+    </section>
+    <p id="message">در حال دریافت آب‌وهوای تهران...</p>
+    <section id="weather" class="weather hidden">
+      <div class="current">
+        <div>
+          <div class="muted" id="place">تهران، ایران</div>
+          <div class="temp"><span id="temp">--</span><small>°C</small></div>
+          <div class="muted">دمای احساس‌شده: <b id="feels">--</b>°</div>
+        </div>
+        <div class="sun">☀️</div>
+      </div>
+      <div class="stats">
+        <div><span>رطوبت</span><b id="humidity">--%</b></div>
+        <div><span>سرعت باد</span><b id="wind">--</b></div>
+        <div><span>بارش</span><b id="rain">--</b></div>
+      </div>
+      <h2>پیش‌بینی ۷ روز آینده</h2>
+      <div id="days" class="days"></div>
+    </section>
+    <footer>داده‌های هواشناسی: Open-Meteo</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
